@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veg Shop</title>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+ 
+</head>
+<body>
+
+<div class="container">
+  <h1>Veg Shop </h1>
+
+  <input type="text" id="itemName" placeholder="Enter vegetable name" />
+  <input type="number" id="itemQty" placeholder="Enter quantity" />
+  <input type="number" id="itemPrice" placeholder="Enter price per item" />
+
+  <button onclick="addItem()">ADD To SHOP</button>
+
+  <div class="count" id="count">Total Items: 0</div>
+
+  <ul id="itemList"></ul>
+</div>
+
+
+</body>
+<script src="script.js"></script>
+</html>
